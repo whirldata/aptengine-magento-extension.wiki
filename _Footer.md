@@ -1,0 +1,1 @@
+Send your business queries to info@whirldatascience.com and send your technical related queries to bi@whirldatascience.com
